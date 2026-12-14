@@ -33,9 +33,11 @@ The output is a diagnosis of the existing portfolio under the model. It is not i
 
 ## View the case study
 
-[Open the portfolio-adequacy case-study notebook](portfolio_adequacy_case_study_v0.1.ipynb).
+[Read the rendered Portfolio Adequacy Case Study v0.1](https://nifemiojo.github.io/portfolio-adequacy-case-study/v0.1/).
 
 The notebook contains the complete narrative, model, simulation, visual evidence, diagnosis and discussion of limitations.
+
+[View the source Jupyter notebook](portfolio_adequacy_case_study_v0.1.ipynb) to inspect or rerun the analysis.
 
 ## Run locally
 
